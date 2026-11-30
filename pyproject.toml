@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bqsim"
+version = "0.1.0"
+description = "Real-time lattice Schwinger-model tools for quantum simulation of baryogenesis toy models"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+circuits = ["qiskit>=1.2", "qiskit-aer>=0.15", "mitiq>=0.40"]
+mps = ["physics-tenpy>=1.0", "quimb>=1.8"]
+dev = ["pytest>=8", "h5py>=3.10", "matplotlib>=3.8", "qiskit>=1.2"]
+
+[tool.setuptools]
+packages = ["bqsim"]

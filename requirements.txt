@@ -1,0 +1,11 @@
+# Colab-tested minimums; pin exact versions in requirements-lock.txt before the paper release.
+numpy>=1.26
+scipy>=1.11
+h5py>=3.10
+matplotlib>=3.8
+pytest>=8
+qiskit>=1.2
+qiskit-aer>=0.15
+mitiq>=0.40
+physics-tenpy>=1.0
+quimb>=1.8

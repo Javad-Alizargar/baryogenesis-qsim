@@ -1,0 +1,18 @@
+# secrets: never commit tokens or keys
+*token*
+*secret*
+*.key
+*.pem
+.env
+.env.*
+fine git*
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+# large or regenerable data (keep paper data under data/paper/)
+data/checkpoints/
+data/raw/
+scratch/

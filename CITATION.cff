@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "baryogenesis-qsim: code and data for quantum simulation of a 1+1D baryogenesis toy model"
+authors:
+  - family-names: Alizargar
+    given-names: Javad
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/Javad-Alizargar/baryogenesis-qsim"
+date-released: 2026-11-28
